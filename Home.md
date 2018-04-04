@@ -13,4 +13,4 @@
 ## Creating a new release
 
 * Change to the gravizool directory: `cd $GOPATH/src/github.com/jeppefrandsen/gravizool`
-* Run `$GOPATH/bin/goxc -pv=<version>`
+* Run `$GOPATH/bin/goxc -pv=v1.0.2`
